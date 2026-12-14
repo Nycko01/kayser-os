@@ -19,6 +19,7 @@ Node.js ≥ 26 · Python ≥ 3.14 (exports) · macOS avec FileVault activé.
 | `npm run db:init` | Crée la base `data/kayser.db` (refuse si elle existe déjà) |
 | `npm run db:import:boutiques` | Importe le référentiel boutiques (une seule fois) |
 | `npm run db:check` | Vérifie l'intégrité et tous les garde-fous |
+| `npm run sauvegarde` | Sauvegarde vérifiée sur la clé chiffrée |
 
 ## Arborescence
 ```
@@ -27,3 +28,8 @@ scripts/     création, import, contrôles
 docs/        décisions d'architecture
 data/        base et fichiers de travail — JAMAIS dans git
 ```
+
+## Sauvegarde
+Brancher la clé (volume chiffré `Kayser-Sauvegarde`), puis `npm run sauvegarde`.
+Chaque sauvegarde est un dossier daté sur la clé ; aucune n'est jamais supprimée automatiquement.
+Restauration : application fermée, copier `kayser.db` de la sauvegarde vers `data/`.
