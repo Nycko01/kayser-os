@@ -1,0 +1,20 @@
+# Données : ne quittent JAMAIS le Mac (ni GitHub, ni iCloud)
+data/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.xlsx
+*.pdf
+
+# Secrets et certificats
+.env
+.env.*
+certs/
+*.pem
+*.key
+
+# Outils
+node_modules/
+.DS_Store
+dist/
